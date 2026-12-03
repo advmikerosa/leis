@@ -1,0 +1,53 @@
+{
+  "gerado_em": "2026-12-03",
+  "commit_upstream": "c9f21b4ab11aa0d7ca6fe861d75028e94219c2d6",
+  "repositorio_upstream": "https://github.com/ctresb/leis",
+  "indices": {
+    "federal-leis.tsv": {
+      "total": 37104,
+      "por_status": {
+        "VIGENTE_COMPILADA": 2172,
+        "VIGENTE_ORIGINAL": 26275,
+        "SEM_INFO": 3075,
+        "NAO_VIGENTE": 4072,
+        "REVOGADA": 1510
+      },
+      "norma_mais_recente": "2026-10-09"
+    },
+    "federal-decretos.tsv": {
+      "total": 124126,
+      "por_status": {
+        "VIGENTE_ORIGINAL": 15784,
+        "SEM_INFO": 103826,
+        "REVOGADA": 4516
+      },
+      "norma_mais_recente": "2026-10-14"
+    },
+    "sc.tsv": {
+      "total": 51199,
+      "por_status": {
+        "VIGENTE_ANOTADA": 41062,
+        "SEM_INFO": 62,
+        "REVOGADA": 10075
+      },
+      "norma_mais_recente": "2026-10-13"
+    },
+    "jurisprudencia.tsv": {
+      "total": 11700,
+      "por_status": {
+        "ATIVA": 10888,
+        "SEM_INFO": 75,
+        "CANCELADA": 737
+      },
+      "norma_mais_recente": "2026-09-15"
+    },
+    "tratados.tsv": {
+      "total": 161,
+      "por_status": {
+        "VIGENTE_ORIGINAL": 161
+      },
+      "norma_mais_recente": ""
+    }
+  },
+  "nucleo_nao_localizadas": []
+}
