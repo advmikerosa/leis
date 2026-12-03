@@ -6,6 +6,7 @@
 # Saída na última linha:
 #   SEM_NOVIDADE <sha>          o original não mudou desde a última sincronização
 #   SINCRONIZADO <ant> <novo>   commit de sincronização criado localmente (falta gerar o índice e enviar)
+#   JA_SINCRONIZADO <novo>      o fork já tem o conteúdo do original (falta só gerar o índice)
 #   DIVERGENCIA                 o fork tem mudanças fora de _vigencia/: nada foi feito, decisão do Mike
 #
 # Como funciona: o commit criado tem dois pais (o fork e o original) e a árvore do original
@@ -26,6 +27,12 @@ fi
 
 git fetch --quiet --depth 1 "$UP" main
 [ "$(git rev-parse FETCH_HEAD)" = "$NOVO" ] || { echo "ERRO: o original mudou durante a coleta"; exit 2; }
+
+# Fork já sincronizado por outro meio (ex.: botão "Sync fork" no GitHub): só falta o índice.
+if git diff --quiet "$NOVO" HEAD -- . ':(exclude)_vigencia'; then
+  echo "JA_SINCRONIZADO $NOVO"
+  exit 0
+fi
 
 # Trava: fora de _vigencia/, o fork tem de ser idêntico ao original da última sincronização.
 if [ -n "$ANT" ]; then
