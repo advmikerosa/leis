@@ -11,7 +11,7 @@ localizar e ler. A citação em peça continua exigindo conferência no texto co
 ## Situação atual
 
 <!-- ESTADO:INICIO -->
-Índice gerado em **2026-12-03**, sobre o original `ctresb/leis` no commit `c9f21b4ab11a`.
+Índice gerado em **2026-12-13**, sobre o original `ctresb/leis` no commit `fffa1c0ef82f`.
 
 | Índice | Normas | Vigentes ou ativas | Norma mais recente |
 | --- | ---: | ---: | --- |
